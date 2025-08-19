@@ -1,0 +1,22 @@
+# Virtual env
+.venv/
+venv/
+env/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Django-specific
+*.sqlite3
+db.sqlite3
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Secrets (if applicable)
+.env
